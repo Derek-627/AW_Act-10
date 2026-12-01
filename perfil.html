@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi perfil</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container-fluid pt-3">
+            <div class="row align-items-center">
+                <div class="col-8 col-md-3 d-flex align-items-center">
+                    <button class="btn btn-light boton-circulo me-3" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal">
+                        <i class="bi bi-list fs-4"></i>
+                    </button>
+                    <a href="inicio.html"><img class="logo-chico" src="images/logo.png" alt="Guías.com"></a>
+                </div>
+                <div class="col-4 col-md-3 order-md-3 d-flex justify-content-end">
+                    <a class="btn btn-light boton-circulo" href="perfil.html" title="Mi perfil">
+                        <i class="bi bi-person fs-4"></i>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 order-md-2 mt-3 mt-md-0">
+                    <div class="input-group caja-gris">
+                        <span class="input-group-text bg-transparent border-0"><i class="bi bi-search"></i></span>
+                        <input id="busqueda" type="text" class="form-control bg-transparent border-0"
+                            placeholder="Buscar guías" onkeydown="buscar(event)">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="collapse" id="menuPrincipal">
+            <ul class="nav nav-pills justify-content-center mt-3">
+                <li class="nav-item"><a class="nav-link enlace-menu text-light" href="inicio.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link enlace-menu text-light" href="explorar.html">Explorar</a></li>
+                <li class="nav-item"><a class="nav-link enlace-menu text-light" href="crearPublicacion.html">Crear publicación</a></li>
+                <li class="nav-item"><a class="nav-link enlace-menu enlace-activo" href="perfil.html">Mi perfil</a></li>
+                <li class="nav-item"><a class="nav-link enlace-menu text-light" href="#" onclick="cerrarSesion()">Cerrar sesión</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="container-fluid mt-4">
+            <div class="row">
+                <aside class="col-md-3 col-lg-2 mb-3">
+                    <div class="caja-gris p-3">
+                        <a class="btn boton-negro w-100 mb-2" href="inicio.html">Inicio</a>
+                        <a class="btn boton-negro w-100 mb-2" href="explorar.html">Explorar</a>
+                        <a class="btn boton-negro w-100 mb-2" href="crearPublicacion.html">Crear publicación</a>
+                        <button type="button" class="btn boton-negro w-100" onclick="cerrarSesion()">Cerrar sesión</button>
+                    </div>
+                </aside>
+
+                <section class="col-md-9 col-lg-10">
+                    <div class="caja-gris p-4">
+                        <div class="text-center mb-4">
+                            <div class="avatar mb-3"><i class="bi bi-person fs-1"></i></div>
+                            <h1 class="fs-4 mb-1">@<span id="nombrePerfil"></span></h1>
+                            <p id="rolPerfil" class="fw-bold mb-1"></p>
+                            <p id="correoPerfil" class="text-secondary small mb-2"></p>
+                            <p class="mb-0"><strong id="totalPublicaciones">0</strong> PUBLICACIONES</p>
+                        </div>
+                        <h2 class="fs-4 text-center mb-4">Mis publicaciones</h2>
+                        <div id="contenedorMias" class="row"></div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-light text-center py-3 mt-4">
+        <p class="mb-1">Salvador Avalos Muñoz · Mateo Isaias Rodriguez Gonzalez</p>
+        <small>UTL LEVN402</small>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/datos.js"></script>
+    <script src="js/perfil.js"></script>
+</body>
+
+</html>

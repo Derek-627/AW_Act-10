@@ -1,0 +1,183 @@
+body{
+    background-color: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.logo{
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+.logo-grande{
+    width: 520px;
+    max-width: 100%;
+    height: auto;
+}
+
+.logo-chico{
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+}
+
+.boton-circulo{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-soporte{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10;
+}
+
+.enlace-menu{
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 50px;
+    margin: 4px 10px;
+    font-style: italic;
+}
+
+.enlace-menu:hover{
+    background-color: #ff2d6f;
+    color: #fff;
+}
+
+.enlace-activo{
+    background-color: #d9d9d9;
+    color: #000;
+}
+
+.caja-gris{
+    background-color: #d9d9d9;
+    border-radius: 25px;
+    color: #000;
+}
+
+.caja-oscura{
+    background-color: #1f1f1f;
+    border-radius: 15px;
+    color: #fff;
+}
+
+.caja-negra{
+    background-color: #000;
+    border-radius: 20px;
+    color: #fff;
+}
+
+.barra{
+    min-height: 40px;
+}
+
+.lateral{
+    min-height: 320px;
+}
+
+.boton-gris{
+    background-color: #262626;
+    color: #fff;
+    border-radius: 25px;
+}
+
+.boton-gris:hover{
+    background-color: #404040;
+    color: #fff;
+}
+
+.boton-negro{
+    background-color: #000;
+    color: #fff;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.boton-negro:hover{
+    background-color: #ff2d6f;
+    color: #fff;
+}
+
+.tipo-activo{
+    background-color: #ff2d6f;
+    color: #fff;
+}
+
+.campo-oscuro{
+    background-color: #1f1f1f;
+    border-radius: 50px;
+    border: 0;
+}
+
+.zona-texto{
+    background-color: #f0f0f0;
+    border: 1px solid #999;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.zona-texto textarea{
+    width: 100%;
+    height: 180px;
+    border: none;
+    background: transparent;
+    resize: none;
+}
+
+.zona-texto textarea:focus{
+    outline: none;
+}
+
+.imagen-juego{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.avatar{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.tarjeta{
+    background-color: #1f1f1f;
+    color: #fff;
+    border: 0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.tarjeta-imagen{
+    height: 160px;
+    object-fit: cover;
+    background-color: #000;
+}
+
+.resumen{
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+footer a{
+    color: #fff;
+}
+
+footer a:hover{
+    color: #ff2d6f;
+}
